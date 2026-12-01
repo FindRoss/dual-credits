@@ -1,0 +1,46 @@
+/*
+Theme Name: Dual Credits
+Template: credits
+Description: Child theme of Credits for the Dual Credits site.
+Version: 0.1.0
+Requires at least: 6.5
+Requires PHP: 8.0
+Text Domain: dual-credits
+*/
+
+/* Sections only this site uses. Colors come from the parent's aliases of this theme.json. */
+
+.gap-report__note { background: var(--c-warn-bg); border: 1px solid var(--c-warn-line); color: var(--c-warn-text); border-radius: 10px; padding: 12px 14px; font-size: 15px; line-height: 1.5; }
+
+.subject-pills { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.block-page .subject-pills a { display: block; padding: 12px 20px; background: var(--c-white); border: 1px solid var(--c-line); border-radius: 999px; font-size: 16px; font-weight: 600; color: var(--c-ink); text-decoration: none; }
+.block-page .subject-pills a:hover { border-color: var(--c-teal); }
+
+.state-panel { display: flex; flex-wrap: wrap; gap: 40px; padding: 40px; background: var(--c-white); border: 1px solid var(--c-line); border-radius: 16px; }
+.state-panel__intro { flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.state-panel__links { flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.state-panel__label { font-size: 16px; font-weight: 600; }
+.state-panel__all { font-size: 15px; font-weight: 600; }
+
+.district-band { display: flex; flex-wrap: wrap; align-items: center; gap: 40px; padding: 48px; background: var(--c-deep); color: var(--c-cream); border-radius: 16px; }
+.district-band__copy { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+.district-band__title { font-size: 36px; line-height: 1.15; font-weight: 700; color: var(--c-cream); }
+.district-band__text { font-size: 17px; line-height: 1.6; color: var(--c-mist); }
+.district-band__offer { flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+.block-page .district-band__list { display: flex; flex-direction: column; gap: 10px; padding-left: 22px; list-style: disc; font-size: 17px; line-height: 1.5; }
+
+.course-list__label { padding: 18px 0 6px; font-size: 14px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--c-muted-soft); }
+
+/* Light version of the free check banner. */
+.cta-band--light { background: var(--c-white); color: var(--c-ink); border: 1px solid var(--c-line); }
+.cta-band--light .cta-band__title { color: var(--c-ink); }
+.cta-band--light .cta-band__text { color: var(--c-muted); }
+.block-page .cta-band--light .wp-block-button__link { background: var(--c-deep); color: var(--c-cream); }
+
+.site-footer__sources { font-size: 14px; line-height: 1.7; color: var(--c-mist-soft); }
+.site-footer__sources a { color: var(--c-cream); }
+
+@media (max-width: 640px) {
+	.state-panel, .district-band { padding: 28px; }
+	.district-band__title { font-size: 28px; }
+}
